@@ -1,0 +1,106 @@
+/* 1. Base Document Reset & Modern Fluid Background Mesh */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(-45deg, #eef2f6, #dbeafe, #e0e7ff, #fae8ff);
+  background-size: 400% 400%;
+  animation: gradientMesh 18s ease infinite;
+  overflow-x: hidden;
+  color: #1e293b;
+}
+
+/* Smooth ambient animation for the background canvas */
+@keyframes gradientMesh {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 2. Premium Interactive Element Hover Rules */
+label[style*="cursor: pointer"]:hover {
+  background: rgba(255, 255, 255, 0.4) !important;
+  border-color: #6366f1 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.15);
+}
+
+button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* Smooth global transitions for standard interactive objects */
+label, button, input, select {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* 3. Futuristic Custom Range Slider Styling (Optuna Control Overrides) */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.2);
+  outline: none;
+}
+
+/* Webkit (Chrome, Safari, Edge) Slider Thumb */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.4);
+  transition: transform 0.1s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.6);
+}
+
+/* Firefox Slider Thumb */
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.4);
+  transition: transform 0.1s ease;
+}
+
+input[type="range"]::-moz-range-thumb:hover {
+  transform: scale(1.15);
+}
+
+/* 4. Elegant Minimalist Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.2);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.4);
+}
