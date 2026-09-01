@@ -1,7 +1,7 @@
 Set-Content -Path "README.md" -Value @"
 # ⚙️ Lightweight Production AutoML Framework
 
-A modern, high-performance, and lightweight Automated Machine Learning (AutoML) framework featuring dual interface support: a **Custom React/Vite Frontend** and a **Streamlit Dashboard**, powered by a robust **FastAPI backend** and **Optuna** hyperparameter optimization.
+A modern, high-performance, and lightweight Automated Machine Learning (AutoML) framework featuring dual interface support:  **Custom React/Vite Frontend** and a **Streamlit Dashboard**, powered by a robust **FastAPI backend** and **Optuna** hyperparameter optimization.
 
 ---
 
