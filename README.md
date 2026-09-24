@@ -4,7 +4,6 @@ Set-Content -Path "README.md" -Value @"
 A modern, high-performance, and lightweight Automated Machine Learning (AutoML) framework featuring dual interface support:  **Custom React/Vite Frontend** and a **Streamlit Dashboard**, powered by a robust **FastAPI backend** and **Optuna** hyperparameter optimization.
 ---
 ## ✨ Key Features
-
 * **Zero-Click Target Auto-Detection:** Automatically inspects uploaded tabular CSV datasets, identifies features, infers task types (Classification or Regression), and selects target columns.
 * **Advanced Hyperparameter Optimization:** Leverages Optuna to tune baseline algorithms, Random Forests, and XGBoost models efficiently.
 * **Dual Interface Architecture:** 
