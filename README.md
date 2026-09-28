@@ -10,7 +10,6 @@ A modern, high-performance, and lightweight Automated Machine Learning (AutoML) 
   * 🖥️ **React Frontend (`http://localhost:5173`):** Modern glassmorphism UI built with Vite, Lucide icons, and real-time processing states.
   * ⚡ **Streamlit Dashboard (`http://localhost:8501`):** Native Python-based web app layout for fast prototyping and instant data previews.
 * **Unified Pipeline Export:** Compiles preprocessing pipelines and winning model estimators into a single, highly portable `.pkl` artifact (`best_model.pkl`) for production inference.
-
 ---
 
 ## 🛠️ Project Structure
